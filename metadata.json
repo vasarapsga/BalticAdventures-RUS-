@@ -1,0 +1,5 @@
+{
+  "name": "BalticAdventures",
+  "description": "A web application to book bus tickets for travel across the Baltic states, to Kaliningrad and Helsinki. It shows travel times and available seats.",
+  "requestFramePermissions": []
+}
